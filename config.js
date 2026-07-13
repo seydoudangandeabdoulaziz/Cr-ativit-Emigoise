@@ -2,14 +2,14 @@
 const eventConfig = {
     // Informations sur l'événement
     eventName: "Journée de la Créativité Emigoise",
-    eventDate: "../../20..", // Exemple: "15 Décembre 2024"
-    eventTime: "..h..", // Exemple: "09h00 - 17h00"
+    eventDate: "08 Janvier 2026", // Exemple: "15 Décembre 2024"
+    eventTime: "21h00", // Exemple: "09h00 - 17h00"
     eventLocation: "Ecole des Mines de L'industrie Et de la Geologie(EMIG)", // Exemple: "Campus Principal, Salle de Conférence"
     eventFullAddress: "Adresse complète à définir",
     
     // Informations de contact
     contactEmail: "creativiteemigoise@gmail.com",
-    contactPhone: "+227 .. .. .. ..",
+    contactPhone: "+227 87 55 59 88",
     contactAddress: "Harobanda,Emig Niamey-Niger",
     
     // Organisateurs
