@@ -2,14 +2,14 @@
 const eventConfig = {
     // Informations sur l'événement
     eventName: "Journée de la Créativité Emigoise",
-    eventDate: "Samedi 14 Fevier 2026", // Exemple: "15 Décembre 2024"
-    eventTime: "20h30", // Exemple: "09h00 - 17h00"
+    eventDate: "../../20..", // Exemple: "15 Décembre 2024"
+    eventTime: "..h..", // Exemple: "09h00 - 17h00"
     eventLocation: "Ecole des Mines de L'industrie Et de la Geologie(EMIG)", // Exemple: "Campus Principal, Salle de Conférence"
     eventFullAddress: "Adresse complète à définir",
     
     // Informations de contact
-    contactEmail: "seydou...abdoulaziz@gmail.com",
-    contactPhone: "+227 87 55 59 88",
+    contactEmail: "creativiteemigoise@gmail.com",
+    contactPhone: "+227 .. .. .. ..",
     contactAddress: "Harobanda,Emig Niamey-Niger",
     
     // Organisateurs
@@ -26,10 +26,10 @@ const eventConfig = {
     
     // Liens sociaux (laissez "#" si non disponibles)
     socialLinks: {
-        facebook: "https://www.linkedin.com/in/seydou-dangande-abdoul-aziz",
-        twitter: "https://www.linkedin.com/in/seydou-dangande-abdoul-aziz",
-        instagram: "https://www.linkedin.com/in/seydou-dangande-abdoul-aziz",
-        linkedin: "https://www.linkedin.com/in/seydou-dangande-abdoul-aziz"
+        facebook: "https://www.linkedin.com",
+        twitter: "https://www.linkedin.com",
+        instagram: "https://www.linkedin.com",
+        linkedin: "https://www.linkedin.com"
     },
     
     // Couleurs personnalisées (optionnel - pour personnalisation avancée)
